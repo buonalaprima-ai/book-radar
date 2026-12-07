@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-06 09:36:05 +0100",
-  "last_run_iso": "2026-12-06T09:36:05+01:00",
-  "outcome": "ok",
+  "last_run": "2026-12-07 09:19:44 +0100",
+  "last_run_iso": "2026-12-07T09:19:44+01:00",
+  "outcome": "1 autori saltati per errori temporanei di Google (503/timeout) — verranno ricontrollati domani",
   "authors_checked": 13,
-  "authors_skipped": 0,
+  "authors_skipped": 1,
   "works_tracked": 188,
   "notifications_sent": 0,
   "google_calls_this_run": 26,
