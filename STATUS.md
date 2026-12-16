@@ -1,8 +1,8 @@
 # 📚 Book Radar — stato
 
-**Ultimo controllo:** 2026-12-15 09:17:21 +0100
+**Ultimo controllo:** 2026-12-16 09:19:01 +0100
 
-- Esito: ⚠️ 1 autori saltati per errori temporanei di Google (503/timeout) — verranno ricontrollati domani
+- Esito: ✅ ok
 - Autori controllati: 13
 - Opere monitorate: 188
 - Notifiche inviate in questo run: 0
