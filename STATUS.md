@@ -1,6 +1,6 @@
 # 📚 Book Radar — stato
 
-**Ultimo controllo:** 2026-12-17 09:15:43 +0100
+**Ultimo controllo:** 2026-12-18 09:29:44 +0100
 
 - Esito: ✅ ok
 - Autori controllati: 13
